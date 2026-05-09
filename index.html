@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> Basith Anugrah Ramadhan</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Selamat Datang di Portofolio Saya</h2>
+            <p>Web Developer | Mobile Enthusiast.</p>
+            <img src="img/GG.jpeg" alt="Foto Profil" />
+        </section>
+
+        <article id="about">
+            <h2>Tentang saya</h2>
+            <p>Saya adalah Mahasiswa Teknik Informatika yang sedang Belajar Pemrograman Web.</p>
+        </article>
+
+        <section id="education">
+            <h2>Riwayat Pendidikan</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Tahun</th>
+                        <th>Institusi</th>
+                        <th>Jurusan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2010-2011</td>
+                        <td>TK Islam Baitul Ihsan Perawang</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>2011-2017</td>
+                        <td>SDN 05 Perawang</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td>2017-2023</td>
+                        <td>Pondok Modern Al-Kautsar Pekanbaru</td>
+                        <td>IPA</td>
+                    </tr>
+                    <tr>
+                        <td>2024-Sekarang</td>
+                        <td>Universitas Islam Riau</td>
+                        <td>Teknik Informatika</td>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div>
+                <h3>Website Portofolio</h3>
+                <p>Membuat website portofolio pribadi menggunakan HTML dan CSS.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Hubungi Saya</h2>
+            <form action="" method="POST">
+                <div>
+                    <label for="name">Nama:Lengkap</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@gmail.com" required>
+                </div>
+
+                <div>
+                    <label for="message">Pesan:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Basith Anugrah Ramadhan. All Rights Reserved.</p>
+    </footer>
+    </body>
+</html>
